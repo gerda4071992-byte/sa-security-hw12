@@ -68,6 +68,7 @@
 
 ## 7. Связанные материалы
 
+- [Задача на разработку — Issue #1](https://github.com/gerda4071992-byte/sa-security-hw12/issues/1)
 - [Спецификация исправления](specification.md)
 - [Критерии приёмки](acceptance-criteria.md)
 - [Оценка остаточного риска](residual-risk.md)
